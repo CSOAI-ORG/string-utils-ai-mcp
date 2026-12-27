@@ -9,7 +9,7 @@ description = "String Utils Ai tools for AI agents. Capabilities: slugify, camel
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [{name = "MEOK AI Labs", email = "nicholas@meok.ai"}]
-dependencies = ["mcp>=1.0.0"]
+dependencies = ["mcp>=1.0.0,<2"]
 keywords = ["mcp", "ai", "meok", "string", "utils"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -21,8 +21,7 @@ classifiers = [
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/string-utils-ai-mcp"
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["server.py", "auth_middleware.py"]
+packages = ["string_utils_ai_mcp"]
 
 [project.scripts]
 string-utils-ai-mcp = "string_utils_ai_mcp.server:main"
